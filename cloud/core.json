@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "configVersion": "2026.12.31.2",
+  "signatureSha256": "064f2deb973aabbe906ebd88688558f2f6de809ff19193c7e726d95e327b2e30",
+  "minVersion": 49,
+  "notice": "",
+  "features": {
+    "coinTransfer": true,
+    "autoSign": true,
+    "shareReward": true,
+    "commentReward": true,
+    "updateCheck": true
+  },
+  "protocol": {
+    "salt": "P.8CGq@Wr~Vs]!4!",
+    "channel": "rtk",
+    "version": "8750",
+    "phoneModel": "vivo_V2415A",
+    "xorRaw": "YXBwcnRrZGxzYnh4c2t5",
+    "chunk": 2097152,
+    "api": "https://rtkapi2.ruansky.net/",
+    "membersApi": "http://rtkapi.ruansky.net/",
+    "fileApi": "http://down2.ruansky.com/"
+  },
+  "coinTransfer": {
+    "defaultKeep": 0,
+    "defaultReason": "金币转移"
+  },
+  "dailyTasks": {
+    "defaultComment": "支持一下，挺不错的",
+    "commentPool": [
+      "支持一下，挺不错的",
+      "顶一下，期待后续更新",
+      "不错，已收藏",
+      "感谢分享，支持一下"
+    ],
+    "sharePerAccount": 2,
+    "commentPerAccount": 2
+  },
+  "weights": {
+    "coinTransfer": {
+      "perResourceCap": 99,
+      "maxConsecutiveFails": 5,
+      "maxSourcePages": 100
+    },
+    "dailyTasks": {
+      "sharePerAccount": 2,
+      "commentPerAccount": 2,
+      "rewardCoin": {
+        "login": 1,
+        "boardSign": 1,
+        "share": 5,
+        "comment": 3
+      },
+      "commentPool": [
+        "支持一下，挺不错的",
+        "顶一下，期待后续更新",
+        "不错，已收藏",
+        "感谢分享，支持一下"
+      ]
+    },
+    "upload": {
+      "maxApks": 10,
+      "chunkBytes": 2097152
+    }
+  },
+  "author": {
+    "name": "YoudianMeaning",
+    "slogan": "rtk搜有点意思.",
+    "note": "项目持续更新，感兴趣的点个关注哦"
+  }
+}

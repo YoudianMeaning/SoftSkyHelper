@@ -79,7 +79,7 @@ https://github.com/YoudianMeaning/youdian-helper/releases/latest/download/Youdia
 
 ## 隐私说明
 
-本仓库仅发布安装包与加密云端配置，不公开源代码与签名密钥。应用不收集、不外传用户账号与密码，所有登录凭据与运行日志仅存于设备本地，请自行保管好账号 JSON 备份。
+本仓库仅发布安装包与云端配置，不公开源代码与签名密钥。应用不收集、不外传用户账号与密码，所有登录凭据与运行日志仅存于设备本地，请自行保管好账号 JSON 备份。
 
 ## 作者信息
 
@@ -87,6 +87,7 @@ https://github.com/YoudianMeaning/youdian-helper/releases/latest/download/Youdia
 
 ## 更新记录
 
+- 2.38：云端规则改为明文 JSON 直接托管，启动自动同步；保留官方签名校验与关于页状态显示。
 - 2.37：云端配置改为加密下发，启动自动同步；改进关于页云端状态显示。
 - 2.36：新增云端配置同步入口与官方签名校验。
 - 2.35：「关于」页新增作者信息。
